@@ -2,7 +2,7 @@
 
 An interactive Business Intelligence web application built with **Streamlit** and **Plotly** to analyze retail sales, profitability, discount impacts, and regional performance using the **Superstore Dataset**.
 
-🔗 **Live Dashboard URL:** [Add your Streamlit Community Cloud URL here]
+🔗 https://superstore-dashboard-m9fj8po5chfbwo8apthah4.streamlit.app/ [Add your Streamlit Community Cloud URL here]
 
 ---
 
